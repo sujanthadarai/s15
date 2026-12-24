@@ -11,3 +11,4 @@ for i in a:
 
 print("Number of uppercase letters:", capital)
 print("Number of lowercase letters:", lower)
+
