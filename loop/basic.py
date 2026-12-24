@@ -73,3 +73,22 @@ for item in something:
 #     print(f"{num} x {i} = {num*i}")
 
 
+# nested loop
+# names=["sujan","ram","rahul"]
+
+# for i in names:
+#     print(i) #sujan
+#     for j in i:
+#         print(j) #s
+#                  #u
+#                  #j
+#                  #a
+#                  #n
+
+a=[3,5,1,2,6]
+b=[2,4,6,8,10]
+
+for i in a:
+    for j in b:
+        if i==j:
+            print(i)
