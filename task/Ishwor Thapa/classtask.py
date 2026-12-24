@@ -14,6 +14,6 @@ upper=0
 for i in a:
     if i.islower():
         lower+=1
-    else:
+    elif i.isupper():
         upper+=1
 print(f"total lower is {lower} and total upper is {upper}")
