@@ -65,10 +65,11 @@ for item in something:
 2 x 9 =18
 2 x 10 =20
 
-'''
-num=int(input("Enter your multiplication number : "))
+ '''
+# num=int(input("Enter your multiplication number : "))
 
-for i in range(1,11):
-    # print(num,"x",i,"=",num*i)
-    print(f"{num} x {i} = {num*i}")
+# for i in range(1,11):
+#     # print(num,"x",i,"=",num*i)
+#     print(f"{num} x {i} = {num*i}")
+
 
