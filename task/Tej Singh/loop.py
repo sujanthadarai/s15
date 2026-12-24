@@ -7,4 +7,4 @@ op=[]
 for i in data:
     if i.startswith("s"):
         op.append(i)
-print(i)
+print(op)
