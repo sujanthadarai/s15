@@ -22,10 +22,10 @@
 #         print(j)
 
 
-a = 20
-while a>0:
-    print("hello softyatri",a)
-    a-=1
+# a = 20
+# while a>0:
+#     print("hello softyatri",a)
+#     a-=1
 
 
 
