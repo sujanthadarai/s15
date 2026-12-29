@@ -50,18 +50,18 @@
 
 
 # guess game 
-# password="sujan"
-# guess =""
+password="sujan"
+guess =""
 
-# count=3 #0
+count=3 #0
 
-# while count>0:
-#     guess=input("enter your password : ") #sfd
-#     if password ==guess:
-#         print("your password correct , welcome to softyatri")
-#         break
-#     count-=1 #2
-#     print("wrong password ")
-#     print(f"{count} attempt left")
-# else:
-#     print("limit is over  . your account is blocked , contact admin  ") 
+while count>0:
+    guess=input("enter your password : ") #sfd
+    if password ==guess:
+        print("your password correct , welcome to softyatri")
+        break
+    count-=1 #2
+    print("wrong password ")
+    print(f"{count} attempt left")
+else:
+    print("limit is over  . your account is blocked , contact admin  ") 
