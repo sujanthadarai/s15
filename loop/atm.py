@@ -39,13 +39,31 @@ while attemp>0:
                 print(f"Your Total Banance is Rs {balance}")
                 break
             elif choice=='2':
-                withdraw_amt=float(input("Enter your withdraw amount : Rs. "))
-                balance-=withdraw_amt
-                print(f"Rs. {withdraw_amt} debit from your account. Now remaining amount is Rs {balance}")
-                break
+                withdraw_amt=float(input("Enter your withdraw amount : Rs. ")) #30000
+                if withdraw_amt>=balance:
+                  print("insufficient balance,you can withdraw")
+                
+                
+                
+                elif withdraw_amt>25000:
+                     print("you can not withdraw greater than 25000")
+
+               
+                                     
+                
+                else:
+                    balance-=withdraw_amt
+                    print(f"Rs. {withdraw_amt}Now remaining amount is Rs {balance}")
+        
+                    
+                    break
             elif choice=='3':
                 deposite_amt=float(input("Enter your deposite amount : Rs. "))
-                balance+=deposite_amt
+                if deposite_amt<=0:
+                    print("you can not deposite amount in negative")
+                
+                else:
+                    balance+=deposite_amt
                 print(f"Rs. {deposite_amt} credit on your account. Now remaining amount is Rs {balance}")
                 break
             elif choice=='4':
