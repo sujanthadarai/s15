@@ -27,5 +27,5 @@ def show():
      op=op+i
      
     print(op) 
-    op+=1        
+           
 show()
